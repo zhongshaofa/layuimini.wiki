@@ -1,27 +1,29 @@
- ## 捐赠支持
- 
- 
-开源项目不易，若此项目能得到你的青睐，可以捐赠支持作者持续开发与维护。
+# Summary
 
- ![Image text](https://chung-common.oss-cn-beijing.aliyuncs.com/donate_qrcode.png)
- 
- > 捐赠名单
- 
-| 捐赠者 | 金额 | 留言| 时间 |
-| --- | --- | --- | --- |
-| *晓 | ￥20.00 | 支持开源项目 | 2019/10/12 11:43 |
-| *ξ | ￥6.66 | 支持开源项目 | 2019/10/12 11:43 |
-| *月 | ￥6.66 | 老铁双击666 | 2019/09/24 09:15 |
-| *龙宽 | ￥10.00 | 支持开源项目 | 2019/09/13 22:09 |
-| c*e | ￥10.00 | 支持开源项目 | 2019/09/10 20:09 |
-| *叶 | ￥20.00 | 支持开源 | 2019/09/10 18:07 |
-| *禹睿 | ￥66.66 | 支持开源项目 | 2019/09/10 18:06
-| *叶 | ￥5.00 | 支持开源项目 | 2019/09/10 17:33 |
-| *伦静 | ￥8.88 | 支持开源项目 | 2019/09/06 17:31 |
-| C*n | ￥50.00 | 支持开源项目 | 2019/08/30 15:26 |
-| 铭*- | ￥6.66 | 支持layui后台模板 | 2019/08/29 11:01 |
-| *刚 | ￥100.00 | 支持开源项目 | 2019/08/28 14:26 |
-| *刚 | ￥18.00 | 支持开源项目 | 2019/08/28 14:21 |
-| *。| ￥4.50 | 赞助你一个4块5的妞 | 2019/08/28 14:13 |
-| *亚楠 | ￥1.00  | 支持开源项目 | 2019/08/27 14:24 |
-| z*b | ￥5.00  | 支持开源项目 | 2019/08/23 17:15 |
+* [交接说明](README.md)
+* [隐私资料（密码信息）](document/secret.md)
+* [项目仓库](document/repo.md)
+* [小程序](document/weapp.md)
+  * [二维码卡号生成规则](document/weapp/qrcode-rule.md)
+  * [公众号模板消息功能](document/template-message.md)
+  * [人脸考勤摄像头](document/aiface/README.md)
+    * [摄像头网关（转发）](document/aiface/gateway/README.md)
+    * [模拟测试工具](document/aiface/tools/post-image/README.md)
+      * [测试教程](document/aiface/tools/post-image/example/README.md)
+    * 操作手册
+      * [ 考勤摄像头操作手册（内部）v1.1](document/aiface/manual/考勤摄像头操作手册（内部）v1.1.md)
+      * [考勤摄像头操作手册v1.1](document/aiface/manual/考勤摄像头操作手册v1.1.md)
+    * Socket接口文档
+      * [考勤桌面端通知接口v1.0.1](document/aiface/desktop-app-api/考勤桌面端通知接口v1.0.1.md)
+      * [考勤桌面端通知接口v1.0.2](document/aiface/desktop-app-api/考勤桌面端通知接口v1.0.2.md)
+    * 开发资料
+      * [百度人脸识别错误码](document/aiface/information/baidu-aiface-errcode.md)
+  * 未分类接口文档
+    * [RPC服务接口文档v1.1.4（打通用户）](document/api/RPC服务接口文档v1.1.4.md)
+    * [小程序考勤接口文档](document/api/考勤接口文档.md)
+* 运维相关
+  * [服务器](document/server.md)
+  * [项目自动部署](document/githook/README.md)
+* 学习笔记
+  * [TARS-PHP实践](document/note/tars-php/README.md)
+  * [TP5中使用RPC-yar框架](document/note/php-yar-rpc-framework.md)
