@@ -3,7 +3,7 @@ layuimini后台模板
 ## 项目介绍
 最简洁、清爽、易用的layui后台框架模板。
 
-支持iframe和onepage双版本进行选择
+支持iframe和onepage双版本进行选择。
 
 项目会不定时进行更新，建议star和watch一份。
 
