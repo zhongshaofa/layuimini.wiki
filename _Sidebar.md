@@ -2,6 +2,6 @@
 
 * [项目介绍](home)
 * [使用说明]()
-  * [iframe 多tab版](document/note/tars-php/README.md)
-  * [onepage 单页版](document/note/php-yar-rpc-framework.md)
+  * [iframe 多tab版](iframe)
+  * [onepage 单页版](onepage)
 * [捐赠名单](donate)
