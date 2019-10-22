@@ -1,29 +1,7 @@
-# Summary
+# 目录大全
 
-* [交接说明](README.md)
-* [隐私资料（密码信息）](document/secret.md)
-* [项目仓库](document/repo.md)
-* [小程序](document/weapp.md)
-  * [二维码卡号生成规则](document/weapp/qrcode-rule.md)
-  * [公众号模板消息功能](document/template-message.md)
-  * [人脸考勤摄像头](document/aiface/README.md)
-    * [摄像头网关（转发）](document/aiface/gateway/README.md)
-    * [模拟测试工具](document/aiface/tools/post-image/README.md)
-      * [测试教程](document/aiface/tools/post-image/example/README.md)
-    * 操作手册
-      * [ 考勤摄像头操作手册（内部）v1.1](document/aiface/manual/考勤摄像头操作手册（内部）v1.1.md)
-      * [考勤摄像头操作手册v1.1](document/aiface/manual/考勤摄像头操作手册v1.1.md)
-    * Socket接口文档
-      * [考勤桌面端通知接口v1.0.1](document/aiface/desktop-app-api/考勤桌面端通知接口v1.0.1.md)
-      * [考勤桌面端通知接口v1.0.2](document/aiface/desktop-app-api/考勤桌面端通知接口v1.0.2.md)
-    * 开发资料
-      * [百度人脸识别错误码](document/aiface/information/baidu-aiface-errcode.md)
-  * 未分类接口文档
-    * [RPC服务接口文档v1.1.4（打通用户）](document/api/RPC服务接口文档v1.1.4.md)
-    * [小程序考勤接口文档](document/api/考勤接口文档.md)
-* 运维相关
-  * [服务器](document/server.md)
-  * [项目自动部署](document/githook/README.md)
-* 学习笔记
-  * [TARS-PHP实践](document/note/tars-php/README.md)
-  * [TP5中使用RPC-yar框架](document/note/php-yar-rpc-framework.md)
+* [项目介绍](README.md)
+* [使用说明]
+  * [iframe 多tab版](document/note/tars-php/README.md)
+  * [onepage 单页版](document/note/php-yar-rpc-framework.md)
+* [捐赠名单](document/secret.md)
