@@ -5,7 +5,7 @@
 
  ![Image text](https://chung-common.oss-cn-beijing.aliyuncs.com/donate_qrcode.png)
  
- > 捐赠名单`按时间排序，如有遗漏请加QQ群联系我`
+ > 捐赠名单 `按时间排序，如有遗漏请加QQ群联系我`
  
 | 捐赠者 | 金额 | 留言| 时间 |
 | --- | --- | --- | --- |
