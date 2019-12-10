@@ -114,7 +114,7 @@
 > 五、在iframe页面中关闭当前Tab窗口
    
   * 如需在iframe页面中，请参考下方代码。（备注：需要引入layuimini.js文件）
-  * 调用方法:layuimini.closeCurrentTab();
+  * 调用方法：`layuimini.closeCurrentTab();`
   * 示例在`user-password.html`,`user-setting.html`页面中都有
 ``` js
     layui.use(['form','layuimini'], function () {
