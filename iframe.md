@@ -110,8 +110,33 @@
         });
      </script>
  ```
+
+> 五、在iframe页面中关闭当前Tab窗口
+   
+  * 如需在iframe页面中，请参考下方代码。（备注：需要引入layuimini.js文件）
+  * 调用方法:layuimini.closeCurrentTab();
+  * 示例在`user-password.html`,`user-setting.html`页面中都有
+``` js
+    layui.use(['form','layuimini'], function () {
+        var form = layui.form,
+            layer = layui.layer,
+            layuimini = layui.layuimini;
+
+        //监听提交
+        form.on('submit(saveBtn)', function (data) {
+            var index = layer.alert(JSON.stringify(data.field), {
+                title: '最终的提交信息'
+            }, function () {
+                layer.close(index);
+                layuimini.closeCurrentTab();
+            });
+            return false;
+        });
+
+    });
+ ```
   
-  > 五、后台主题方案配色
+  > 六、后台主题方案配色
   
  * 系统已内置12套主题配色，如果需要自定义皮肤配色，请在`layuimini.bgColorConfig`方法内按相同格式添加。
  ``` js
