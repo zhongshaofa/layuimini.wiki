@@ -99,6 +99,66 @@
     <a href="javascript:;" data-content-href="page/user-setting.html" data-title="基本资料">基本资料</a>
 
  ```
+
+> 五、在js中跳转页面
+
+  * 如需在js跳转页面，请参考下方代码。（备注：需要引入layuimini.js文件）
+  * 调用方法：`layuimini.hash(href);`
+  * 示例在`user-setting.html`页面中
+``` js
+    layui.use(['form','layuimini'], function () {
+        var form = layui.form,
+            layer = layui.layer,
+            layuimini = layui.layuimini;
+
+        /**
+         * 初始化表单，要加上，不然刷新部分组件可能会不加载
+         */
+        form.render();
+
+        //监听提交
+        form.on('submit(saveBtn)', function (data) {
+            var index = layer.alert(JSON.stringify(data.field), {
+                title: '最终的提交信息'
+            }, function () {
+                layer.close(index);
+                layuimini.hash('page/welcome-1.html');
+            });
+            return false;
+        });
+
+    });
+ ```
+
+> 六、在js中局部刷新页面
+
+  * 如需在js局部刷新页面，请参考下方代码。（备注：需要引入layuimini.js文件）
+  * 调用方法：`layuimini.refresh();`
+  * 示例在`user-password.html`页面中
+``` js
+    layui.use(['form','layuimini'], function () {
+        var form = layui.form,
+            layer = layui.layer,
+            layuimini = layui.layuimini;
+
+        /**
+         * 初始化表单，要加上，不然刷新部分组件可能会不加载
+         */
+        form.render();
+
+        //监听提交
+        form.on('submit(saveBtn)', function (data) {
+            var index = layer.alert(JSON.stringify(data.field), {
+                title: '最终的提交信息'
+            }, function () {
+                layer.close(index);
+                layuimini.refresh();
+            });
+            return false;
+        });
+
+    });
+ ```
   
   > 五、后台主题方案配色
   
