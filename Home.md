@@ -7,7 +7,7 @@ layuimini后台模板
 
 项目会不定时进行更新，建议star和watch一份。
 
-技术交流QQ群：[561838086](https://jq.qq.com/?_wv=1027&k=5JRGVfe) `加群请备注来源：如gitee、github、官网等`。
+技术交流QQ群：[667813249](https://jq.qq.com/?_wv=1027&k=5lyiE2Q)、[561838086🈵](https://jq.qq.com/?_wv=1027&k=5JRGVfe) `加群请备注来源：如gitee、github、官网等`。
 
 ## 代码仓库(iframe 多tab版)
  * 在线预览地址：[http://layuimini.99php.cn](http://layuimini.99php.cn)
