@@ -12,6 +12,9 @@
 * 优化手机端初始化时的自适应，不会出现闪动的问题。
 * 重构手机端左侧菜单，弹出菜单时不会挤压内容内面。
 * 优化初始化时的接口返回的数据格式`api/init.json`，以适配单模块的切换。
+* 新增初始化加载层，更好的视觉体验
+* 优化主题配色方案
+
 
 
 ### 基础参数一览表
@@ -26,7 +29,7 @@
 | bgColorDefault | 主题默认配置 | int | 0 | 如需添加更多主题信息，请在`js/lay-module/layuimini/miniTheme.js`文件内添加|
 | multiModule | 是否开启多模块 | bool | false | 个人建议开启 |
 | menuChildOpen | 是否默认展开菜单 | bool | false | 个人建议关闭 |
-| loadingTime| 初始化加载时间 | 0 | false | 建议0-2之间 |
+| loadingTime| 初始化加载时间 | 0 | 0 | 建议0-2之间 |
 
 > 示例说明
  ``` js
