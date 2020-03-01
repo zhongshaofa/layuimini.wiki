@@ -26,6 +26,7 @@
 | bgColorDefault | 主题默认配置 | int | 0 | 如需添加更多主题信息，请在`js/lay-module/layuimini/miniTheme.js`文件内添加|
 | multiModule | 是否开启多模块 | bool | false | 个人建议开启 |
 | menuChildOpen | 是否默认展开菜单 | bool | false | 个人建议关闭 |
+| loadingTime| 初始化加载时间 | 0 | false | 建议0-2之间 |
 
 > 示例说明
  ``` js
@@ -37,6 +38,7 @@
             bgColorDefault: 0,          // 主题默认配置
             multiModule: true,          // 是否开启多模块
             menuChildOpen: false,       // 是否默认展开菜单
+            loadingTime: 0,             // 初始化加载时间
         };
         miniAdmin.render(options);
     
