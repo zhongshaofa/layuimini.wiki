@@ -184,27 +184,29 @@
  * 系统已内置12套主题配色，如果需要自定义皮肤配色，请在`miniTheme.bgColorConfig`方法内按相同格式添加。
  ``` js
     var bgColorConfig = [
-        {
-            headerRight: '#1aa094',
-            headerRightThis: '#197971',
-            headerLogo: '#243346',
-            menuLeft: '#2f4056',
-            menuLeftThis: '#1aa094',
-            menuLeftHover: '#3b3f4b',
-        },
-        {
-            headerRight: '#23262e',
-            headerRightThis: '#0c0c0c',
-            headerLogo: '#0c0c0c',
-            menuLeft: '#23262e',
-            menuLeftThis: '#1aa094',
-            menuLeftHover: '#3b3f4b',
-        }
+                {
+                    headerRight: '#1aa094',
+                    headerRightThis: '#197971',
+                    headerLogo: '#243346',
+                    menuLeft: '#2f4056',
+                    menuLeftThis: '#1aa094',
+                    menuLeftHover: '#3b3f4b',
+                    tabActive: '#1aa094',
+                },
+                {
+                    headerRight: '#23262e',
+                    headerRightThis: '#0c0c0c',
+                    headerLogo: '#0c0c0c',
+                    menuLeft: '#23262e',
+                    menuLeftThis: '#737373',
+                    menuLeftHover: '#3b3f4b',
+                    tabActive: '#23262e',
+                }
     ];
   ```
  
-  ## 常见问题
+### 常见问题
   * <font color=red>修改js后刷新页面未生效，请尝试清除浏览器缓存。</font>
   * IIS环境下请配置支持解析`.json`格式文件
-  ## 备注信息
+### 备注信息
   * 菜单栏建议最多四级菜单，四级以后菜单显示并没有那么友好。
