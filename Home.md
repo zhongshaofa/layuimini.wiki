@@ -3,8 +3,6 @@ layuimini后台模板
 ## 项目介绍
 最简洁、清爽、易用的layui后台框架模板。
 
-支持iframe和onepage双版本进行选择 `建议iframe版`。
-
 项目会不定时进行更新，建议star和watch一份。
 
 技术交流QQ群：[667813249](https://jq.qq.com/?_wv=1027&k=5lyiE2Q)、[561838086🈵](https://jq.qq.com/?_wv=1027&k=5JRGVfe) `加群请备注来源：如gitee、github、官网等`。
@@ -20,18 +18,26 @@ layuimini后台模板
 * 刷新页面会保留当前的窗口，并且会定位当前窗口对应左侧菜单栏。
 * 支持font-awesome图标选择插件
 
+
 ## 代码仓库(iframe 多tab版)
 
 ##### v2版
  * 在线预览地址：[http://layuimini.99php.cn/iframe/v2](http://layuimini.99php.cn/iframe/v2)
  * GitHub仓库地址：[https://github.com/zhongshaofa/layuimini/tree/v2](https://github.com/zhongshaofa/layuimini/tree/v2)
  * Gitee仓库地址：[https://gitee.com/zhongshaofa/layuimini/tree/v2](https://gitee.com/zhongshaofa/layuimini/tree/v2)
- ##### v1版
+##### v1版
   * 在线预览地址：[http://layuimini.99php.cn](http://layuimini.99php.cn)
   * GitHub仓库地址：[https://github.com/zhongshaofa/layuimini/tree/master](https://github.com/zhongshaofa/layuimini/tree/master)
   * Gitee仓库地址：[https://gitee.com/zhongshaofa/layuimini/tree/master](https://gitee.com/zhongshaofa/layuimini/tree/master)
  
- ## 代码仓库(onepage 单页版)
+## 代码仓库(onepage 单页版)
+
+##### v2版
+ * 在线预览地址：[http://layuimini.99php.cn/onepage/v2](http://layuimini.99php.cn/onepage/v2)
+ * GitHub仓库地址：[https://github.com/zhongshaofa/layuimini/tree/v2-onepage](https://github.com/zhongshaofa/layuimini/tree/v2-onepage)
+ * Gitee仓库地址：[https://gitee.com/zhongshaofa/layuimini/tree/v2-onepage](https://gitee.com/zhongshaofa/layuimini/tree/v2-onepage)
+ 
+##### v1版
  * 在线预览地址：[http://layuimini-onepage.99php.cn](http://layuimini-onepage.99php.cn)
  * GitHub仓库地址：[https://github.com/zhongshaofa/layuimini/tree/onepage](https://github.com/zhongshaofa/layuimini/tree/onepage)
  * Gitee仓库地址：[https://gitee.com/zhongshaofa/layuimini/tree/onepage](https://gitee.com/zhongshaofa/layuimini/tree/onepage)
@@ -44,14 +50,29 @@ layuimini后台模板
 ##### iframe v1版
  * GitHub下载命令：`git clone https://github.com/zhongshaofa/layuimini -b master`
  * Gitee下载命令：`git clone https://gitee.com/zhongshaofa/layuimini -b master`
-##### 单页版
+##### 单页版 v2版
+ * GitHub下载命令：`git clone https://github.com/zhongshaofa/layuimini -b v2-onepage`
+ * Gitee下载命令：`git clone https://gitee.com/zhongshaofa/layuimini -b v2-onepage`
+##### 单页版 v1版
  * GitHub下载命令：`git clone https://github.com/zhongshaofa/layuimini -b onepage`
  * Gitee下载命令：`git clone https://gitee.com/zhongshaofa/layuimini -b onepage`
 ##### 发行版地址
 * GitHub发版地址：[https://github.com/zhongshaofa/layuimini/releases](https://github.com/zhongshaofa/layuimini/releases)
 * Gitee发版地址：[https://gitee.com/zhongshaofa/layuimini/releases](https://gitee.com/zhongshaofa/layuimini/releases)
-
+ 
 ## 效果预览
 > 总体预览
 
-![Image text](https://chung-common.oss-cn-beijing.aliyuncs.com/home.png)
+![Image text](./images/home.png)
+
+## 使用说明
+
+文档地址：[查看文档](https://github.com/zhongshaofa/layuimini/wiki)
+ 
+ ## 捐赠支持
+ 
+开源项目不易，若此项目能得到你的青睐，可以捐赠支持作者持续开发与维护，感谢所有支持开源的朋友。
+
+ ![Image text](https://chung-common.oss-cn-beijing.aliyuncs.com/donate_qrcode.png)
+
+捐赠名单：[查看名单](https://github.com/zhongshaofa/layuimini/wiki/donate) 
