@@ -31,6 +31,7 @@
 | menuChildOpen | 是否默认展开菜单 | bool | false | 个人建议关闭 |
 | loadingTime| 初始化加载时间 | 0 | 0 | 建议0-2之间 |
 | pageAnim| iframe窗口动画 | bool | false | 添加tab或者切换时的过渡动漫 |
+| maxTabNum| 最大的tab打开数量 | int | 20 | 防止打开太多的tab窗口导致页面卡死 |
 
 > 示例说明
  ``` js
