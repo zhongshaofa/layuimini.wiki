@@ -30,6 +30,7 @@
 | multiModule | 是否开启多模块 | bool | false | 个人建议开启 |
 | menuChildOpen | 是否默认展开菜单 | bool | false | 个人建议关闭 |
 | loadingTime| 初始化加载时间 | 0 | 0 | 建议0-2之间 |
+| pageAnim| iframe窗口动画 | bool | false | 添加tab或者切换时的过渡动漫 |
 
 > 示例说明
  ``` js
@@ -42,6 +43,7 @@
             multiModule: true,          // 是否开启多模块
             menuChildOpen: false,       // 是否默认展开菜单
             loadingTime: 0,             // 初始化加载时间
+            pageAnim: true,             // iframe窗口动画
         };
         miniAdmin.render(options);
     
